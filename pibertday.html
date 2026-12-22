@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>abe my goated IT baby</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg, #e3f2fd, #90caf9, #ef9a9a, #ef5350
+  );
+  font-family: Georgia, serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px 12px;
+}
+
+.card {
+  background: #fffafa;
+  max-width: 650px;
+  width: 100%;
+  padding: 35px 25px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 12px 35px #173f7a44;
+  border: 2px solid #90caf9;
+  position: relative;
+  z-index: 2;
+}
+
+.butterfly {
+  font-size: 65px;
+  animation: bounce 2s infinite;
+}
+
+h1 {
+  color: #c62828;
+  font-size: 32px;
+}
+
+.subtitle {
+  color: #245b9e;
+  font-style: italic;
+}
+
+button {
+  border: none;
+  background: linear-gradient(135deg, #ef5350, #42a5f5);
+  color: white;
+  border-radius: 30px;
+  padding: 15px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 15px 0;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #d32f2f, #1976d2);
+  transform: scale(1.05);
+}
+
+#letter {
+  display: none;
+  text-align: left;
+  margin-top: 25px;
+  padding: 22px;
+  background: #f1f7ff;
+  border-radius: 18px;
+  border-left: 5px solid #ef5350;
+  animation: fadeIn 1.2s ease;
+}
+
+#letter p {
+  color: #344b70;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 22px;
+}
+
+.signature {
+  text-align: center;
+  font-weight: bold;
+  color: #c62828 !important;
+}
+
+.heart {
+  position: fixed;
+  bottom: -40px;
+  pointer-events: none;
+  z-index: 3;
+  animation: floatUp 5s linear forwards;
+}
+
+@keyframes bounce {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="butterfly">🦋</div>
+
+  <h1>Happiesytt Birthday, Abii</h1>
+
+  <p class="subtitle">
+    for my IT baby pwede paayos ng ref namin🥺
+  </p>
+
+  <button id="openButton" onclick="openLetter()">
+    Open IT OPEN OPEN 💜❤
+  </button>
+
+  <div id="letter">
+
+    <p>
+      Happiest birthday babyyy kong IT!! another year of you blessing us with ur presence and love! so grateful to still have you in my life, and so thankful that i still got to see u grow in lifee 🥹.
+    </p>
+
+    <p>
+      I know life hasn't always been easy for you. but, you're still here, still growing, and still working towards the things that you want to achieve. I'm so proud of uu, lovee, even though hindi na tayo gano'n nag-uusap i still find myself being proudwpag nakikita ko posts mo. things and situations are hard, but u still continue to move forward.
+    </p>
+
+    <p>
+      I hope you give yourself that same love and understanding. and I hope this new chapter brings you closer
+      to all the dreams you've been working so hard
+      for. sana makuha mo lahat ng pinagdarasal at
+      pinaghihirapan mo. I hope you meet people who
+      will genuinely appreciate you, people who will
+      make you feel that you never have to question
+      your worth, and people who will love you
+      exactly as you are. walang labis, walang kulang
+      That's all I'm asking for all of u, to not receive less of the love that u give to others.
+    </p>
+
+    <p>
+      and things may not be the same anymore,
+      but please know that you all still have me.
+      I'll always be rooting for you, and wishing you nothing
+      but the best. kahit gaano pa karami ang
+      magbago, I'll always be happy to see you grow
+      and become the person you've always wanted
+      to be.
+    </p>
+
+    <p class="signature">
+      happiest birthday, IT koo! ❤🦋
+      u da goat always i lovee youu!!
+
+      protect your heart at all cost, babe!
+    </p>
+
+  </div>
+</div>
+
+<script>
+function openLetter() {
+  const letter = document.getElementById("letter");
+  const button = document.getElementById("openButton");
+
+  letter.style.display = "block";
+  button.style.display = "none";
+
+  for (let i = 0; i < 35; i++) {
+    setTimeout(createHeart, i * 120);
+  }
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+
+  heart.textContent = Math.random() > 0.5 ? "❤️" : "💙";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize =
+    (15 + Math.random() * 25) + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 5000);
+}
+</script>
+
+</body>
+</html>
